@@ -9,15 +9,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --navy:#0D1F3C; --navy2:#162D56; --blue:#1A6EBD; --cyan:#00B4CC;
-      --bg:#F4F7FB; --bg2:#E8EDF5; --white:#FFFFFF;
-      --text:#1A1D27; --muted:#5C6478; --border:#D1D9E6; --radius:10px;
+      --navy:#090909; --navy2:#171717; --blue:#E50914; --cyan:#FF2638;
+      --bg:#0B0B0D; --bg2:#151515; --white:#141414;
+      --text:#F5F5F5; --muted:#B2B2B2; --border:#303030; --radius:10px;
     }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     html{scroll-behavior:smooth;}
     body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;}
 
-    nav{position:sticky;top:0;z-index:100;background:rgba(13,31,60,0.97);backdrop-filter:blur(10px);
+    nav{position:sticky;top:0;z-index:100;background:rgba(8,8,8,0.97);backdrop-filter:blur(10px);
       padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:58px;
       border-bottom:1px solid rgba(255,255,255,0.08);}
     .nav-logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1rem;color:#fff;}
@@ -34,9 +34,9 @@
       pointer-events:none;}
     .hero-inner{max-width:940px;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
 
-    .ticket-console{background:#0a1628;border:1px solid rgba(0,180,204,0.25);border-radius:14px;
+    .ticket-console{background:#090909;border:1px solid rgba(0,180,204,0.25);border-radius:14px;
       overflow:hidden;font-family:'JetBrains Mono',monospace;font-size:0.78rem;}
-    .ticket-bar{background:#0e1e38;padding:10px 16px;display:flex;align-items:center;gap:8px;
+    .ticket-bar{background:#171717;padding:10px 16px;display:flex;align-items:center;gap:8px;
       border-bottom:1px solid rgba(255,255,255,0.06);}
     .ticket-bar span{font-family:'Inter',sans-serif;font-size:0.72rem;color:rgba(255,255,255,0.45);}
     .dot{width:10px;height:10px;border-radius:50%;}
@@ -131,7 +131,7 @@
     .cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;}
     .cert-card{background:var(--white);border:1px solid var(--border);border-radius:14px;
       padding:22px;display:flex;flex-direction:column;gap:10px;}
-    .cert-logo{width:44px;height:44px;border-radius:10px;background:#1a4484;
+    .cert-logo{width:44px;height:44px;border-radius:10px;background:#A80812;
       display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;
       font-size:0.7rem;font-weight:700;color:#fff;letter-spacing:0.05em;}
     .cert-card h4{font-family:'Space Grotesk',sans-serif;font-size:0.88rem;font-weight:700;color:var(--navy);}
@@ -173,8 +173,47 @@
     .btn-github:hover{opacity:.85;}
     .btn-github svg{width:20px;height:20px;fill:var(--navy);}
 
-    footer{background:#070f1d;color:rgba(255,255,255,0.3);text-align:center;padding:24px 5%;font-size:0.78rem;}
+    footer{background:#050505;color:rgba(255,255,255,0.3);text-align:center;padding:24px 5%;font-size:0.78rem;}
     footer span{color:var(--cyan);}
+
+
+    /* Thème rouge & noir */
+    nav{background:rgba(8,8,8,.97);}
+    .hero{background:#090909;}
+    .section-title,.about-card h3,.skill-card-head h3,.exp-role,
+    .proj-card h4,.cert-card h4,.edu-item h3{color:#F5F5F5;}
+    .about-card,.skill-card,.exp-card,.proj-card,.cert-card{
+      background:#151515;border-color:#303030;
+    }
+    .about-card,.skill-card,.cert-card{box-shadow:0 8px 28px rgba(0,0,0,.22);}
+    .info-row,.exp-list li{border-color:#303030;}
+    .info-row span:last-child,.about-text p strong{color:#F5F5F5;}
+    .stag{background:#202020;color:#E8E8E8;border-color:#383838;}
+    .stag.hi{background:rgba(229,9,20,.13);color:#FF6670;border-color:rgba(229,9,20,.4);}
+    .exp-card{border-left-color:#E50914;}
+    .edu-timeline::before{background:linear-gradient(to bottom,#E50914,#65070D);}
+    .edu-item::before{background:#E50914;box-shadow:0 0 0 2px #E50914;border-color:#151515;}
+    .cert-status.done{background:rgba(229,9,20,.14);color:#FF6670;}
+    .cert-status.ongoing{background:rgba(250,175,0,.12);color:#F4C65E;}
+    .btn-primary{background:#E50914;color:#fff;}
+    .btn-primary:hover{background:#B80710;}
+    .btn-ghost:hover{border-color:#FF2638;color:#FF2638;}
+    .contact-icon{background:rgba(229,9,20,.12);border-color:rgba(229,9,20,.3);}
+    .btn-github{background:#E50914;color:#fff;}
+    .btn-github svg{fill:#fff;}
+    .github-block{background:#121212;border-color:#303030;}
+    .nav-links a:hover{color:#FF2638;}
+    .nav-logo span,.hero-name span,footer span{color:#FF2638;}
+    .section-label{color:#FF2638;}
+    .skill-icon{background:#26090C;}
+    .skill-icon svg{stroke:#FF2638;}
+    .contact-icon svg{stroke:#FF2638;}
+    .exp-company,.edu-school{color:#FF6670;}
+    .ticket-console{border-color:rgba(229,9,20,.35);}
+    .ticket-bar{background:#171717;}
+    .t-label{color:rgba(255,70,82,.85);}
+    .t-cyan{color:#FF2638;}
+    .cursor{background:#FF2638;}
 
     @media(max-width:768px){
       .hero-inner{grid-template-columns:1fr;gap:40px;}
@@ -214,7 +253,7 @@
       </div>
       <div class="hero-cta">
         <a href="#contact" class="btn-primary">Me contacter</a>
-        <a href="https://github.com/justindoglo" target="_blank" class="btn-ghost">GitHub →</a>
+        <a href="https://github.com/KJPrivilege" target="_blank" class="btn-ghost">GitHub →</a>
       </div>
     </div>
 
@@ -262,7 +301,7 @@
       </div>
       <div class="about-text">
         <p>Diplômé en <strong>ingénierie des systèmes informatiques</strong> de SUPMTI Meknès, je me spécialise dans le support utilisateurs et l'administration des environnements Windows/Linux en entreprise.</p>
-        <p>Mon stage à <strong>INELCIA Meknès</strong> m'a permis d'acquérir une expérience concrète sur <strong>Active Directory</strong>, <strong>Microsoft 365</strong> et <strong>GLPI</strong>, en gérant des incidents quotidiens et des comptes utilisateurs.</p>
+        <p>Mon stage à <strong>INTELCIA Meknès</strong> m'a permis d'acquérir une expérience concrète sur <strong>Active Directory</strong>, <strong>Microsoft 365</strong> et <strong>GLPI</strong>, en gérant des incidents quotidiens et des comptes utilisateurs.</p>
         <p>Passionné de cybersécurité, je contribue à des projets open-source (IDS Snort, Scapy) et maintiens une veille active sur les protocoles réseau. Je cherche à rejoindre une équipe IT pour contribuer à la qualité de service.</p>
         <div class="stat-row">
           <div class="stat"><div class="stat-n">3<span>+</span></div><div class="stat-l">ans de formation IT</div></div>
@@ -366,7 +405,7 @@
       <div class="exp-head">
         <div>
           <div class="exp-role">Technicien Support IT — Helpdesk N1 / N2</div>
-          <div class="exp-company">INELCIA Meknès</div>
+          <div class="exp-company">INTELCIA Meknès</div>
         </div>
         <div class="exp-badge">Juin – Août 2025</div>
       </div>
@@ -465,15 +504,15 @@
         </div>
         <div class="contact-item">
           <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></div>
-          <div><div class="contact-label">LinkedIn</div><div class="contact-val"><a href="https://linkedin.com/in/justindoglo" target="_blank">linkedin.com/in/justindoglo</a></div></div>
+          <div><div class="contact-label">LinkedIn</div><div class="contact-val"><a href="https://linkedin.com/in/justin-doglo-a62b8325a" target="_blank">linkedin.com/in/justin-doglo-a62b8325a</a></div></div>
         </div>
       </div>
       <div class="github-block">
         <h3>Mes projets sur GitHub</h3>
         <p>Scripts IDS Snort, analyseurs réseau Scapy, et projets académiques en Python, SQL et sécurité réseau. Contributions open-source régulières.</p>
-        <a href="https://github.com/justindoglo" target="_blank" class="btn-github">
+        <a href="https://github.com/KJPrivilege" target="_blank" class="btn-github">
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-          github.com/justindoglo
+          github.com/KJPrivilege
         </a>
       </div>
     </div>
